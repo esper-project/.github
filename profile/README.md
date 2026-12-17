@@ -2,6 +2,8 @@
 
 **Open-source cryptographic media provenance, selective redaction, and physical-sensor attestation.**
 
+**[Try the interactive showcase & offline browser verifier →](https://esper-project.github.io/EsperCam/)** *(runs real `esper-verify` & `esper-redact` in WebAssembly — no install required)**
+
 Esper defines the deterministic `Esper v1` wire format and reference implementations in Rust and Swift so signed `.mp4` and `.jpg` captures remain verifiable offline while staying playable in standard decoders.
 
 > **Status:** Experimental / Pre-Audit (`0.1.0`, wire format `Esper v1`). Core commitment trees, hybrid `P-256 + ML-DSA-65` signatures, lossless JPEG photo redaction, RFC 3161 CMS timestamp verification and Layer 1 physical telemetry are implemented and tested; Apple App Attest X.509 chain verification remains incomplete. Do not rely on `0.1.0` for legal proceedings or high-risk operational use yet.
