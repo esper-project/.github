@@ -4,7 +4,7 @@
 
 Esper defines the deterministic `Esper v1` wire format and reference implementations in Rust and Swift so signed `.mp4` and `.jpg` captures remain verifiable offline while staying playable in standard decoders.
 
-> **Status:** Experimental / Pre-Audit (`0.1.0`, wire format `Esper v1`). Core commitment trees, hybrid `P-256 + ML-DSA-65` signatures, lossless JPEG photo redaction, and Layer 1 physical telemetry are implemented and tested; Apple App Attest X.509 chain verification and RFC 3161 CMS timestamp verification remain incomplete. Do not rely on `0.1.0` for legal proceedings or high-risk operational use yet.
+> **Status:** Experimental / Pre-Audit (`0.1.0`, wire format `Esper v1`). Core commitment trees, hybrid `P-256 + ML-DSA-65` signatures, lossless JPEG photo redaction, RFC 3161 CMS timestamp verification and Layer 1 physical telemetry are implemented and tested; Apple App Attest X.509 chain verification remains incomplete. Do not rely on `0.1.0` for legal proceedings or high-risk operational use yet.
 
 ### Flagship Repository
 
